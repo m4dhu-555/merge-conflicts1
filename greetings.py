@@ -1,1 +1,1 @@
-print("Welcome to Source Code Lab")
+print("Welcome to Programming Lab")
